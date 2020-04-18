@@ -18,5 +18,5 @@ Directly imported from [openrazer](https://github.com/openrazer/openrazer/tree/m
 Razer Chroma control:
 
         razerchromacommon.h
-	razerchromacommon.c	
+        razerchromacommon.c	
 	
