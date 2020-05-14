@@ -1,7 +1,7 @@
 # Driver file explanations
 ## Ported drivers
 
-Razer common drivers ported from Linux to macOS. Files from [osx-razer-blade](https://github.com/kprinssu/osx-razer-blade) project.
+Razer common drivers ported from Linux to macOS. Files from [osx-razer-blade](https://github.com/kprinssu/osx-razer-blade) project:
 
 	razercommon.c	        
 	razercommon.h	   
