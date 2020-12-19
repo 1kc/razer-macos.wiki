@@ -1,3 +1,9 @@
+# Tech stack overview
+
+* Drivers - C
+* Node native modules for calling C driver functions - Some C++
+* UI - Electron React app in Javascript
+
 # Driver file explanations
 ## Ported drivers
 
