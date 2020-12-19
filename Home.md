@@ -1,8 +1,12 @@
-# Tech stack overview
+# Tech stack
 
+## Overview
 * Drivers - C
 * Node native modules for calling C driver functions - Some C++
 * UI - Electron React app in Javascript
+
+## Architecture
+Electron (JavaScript) -> node-addon-api (C++) -> ported openrazer drivers (C)
 
 # Driver file explanations
 ## Ported drivers
