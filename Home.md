@@ -49,7 +49,7 @@ One example might look like:
     "name": Will be shown in the GUI as the device name
     "productId": Used to identify the device (node-addon reports this)
     "mainType": used to assign common features for this device type
-    "image": Used in the configuration window
+    "image": Shown in the configuration window
 
 All available feature identifier strings are defined in [featurehelper.js](https://github.com/1kc/razer-macos/blob/master/src/main/feature/featurehelper.js)
 
