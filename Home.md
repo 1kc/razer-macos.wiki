@@ -55,12 +55,12 @@ All available feature identifier strings are defined in [featurehelper.js](https
 
 ## Property: features (default: null)
 If you know that your device has only a subset of all the features razer-macos provides, you can define them here.
-Keep in mind though that new features added by the razer-macos community won't be automatically shown. If that's not what you want, you should define "featuresMissing".
+Keep in mind though that new features added by the razer-macos community won't be automatically shown. If that's not what you want, you should define "featuresMissing" instead.
 
     "features": ["static", "oldMouseEffects", "dpi", "mouseBrightness"]
 
 ## Property: featuresMissing (default: null)
-If you know your device is not having a feature, you can exclude it. Keep in mind though that new features added by the razer-macos community will be automatically shown for this device as well. If that's not what you want, you should define "features". 
+If you know your device is not having a feature, you can exclude it. Keep in mind though that new features added by the razer-macos community will be automatically shown for this device as well. If that's not what you want, you should define "features"  instead. 
 
     "featuresMissing": ["none", "waveSimple", "spectrum", "reactive", "breathe"]
 
@@ -70,26 +70,26 @@ Sometimes a device has a feature but only supports part of it. This field allows
 Take the following featuresConfig of the Razer Abyssus V2 as an example:
 
     "featuresConfig": [
-    {
-      "static": { // the mouse has no red color. Impacts menu & color picker
-        "disabledRed": true 
-      }
-    },
-    {
-      "oldMouseEffects": { // does not have the scroll sub feature
-        "disabledScroll": true 
-      }
-    },
-    {
-      "mouseBrightness": { // lacks brightness control for these LED
-        "disabledLogo": true,
-        "disabledLeft": true,
-        "disabledRight": true
-      }
-    },
-    {
-      "dpi": { // can only go up to 5000 DPI
-        "max": 5000
-      }
-    }
+        {
+          "static": { // the mouse has no red color. Impacts menu & color picker
+            "disabledRed": true 
+          }
+        },
+        {
+          "oldMouseEffects": { // does not have the scroll sub feature
+            "disabledScroll": true 
+          }
+        },
+        {
+          "mouseBrightness": { // lacks brightness control for these LED
+            "disabledLogo": true,
+            "disabledLeft": true,
+            "disabledRight": true
+          }
+        },
+        {
+          "dpi": { // can only go up to 5000 DPI
+            "max": 5000
+          }
+        }
     ]
