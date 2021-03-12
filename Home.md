@@ -68,23 +68,24 @@ If you know your device is not having a feature, you can exclude it. Keep in min
 
 Sometimes a device has a feature but only supports part of it. This field allows to further configure a feature (if the feature allows it of course)
 Take the following featuresConfig of the Razer Abyssus V2 as an example:
+    
 
     "featuresConfig": [
         {
           "static": { // the mouse has no red color. Impacts menu & color picker
-            "disabledRed": true 
+            "enabledRed": false 
           }
         },
         {
           "oldMouseEffects": { // does not have the scroll sub feature
-            "disabledScroll": true 
+            "enabledScroll": false 
           }
         },
         {
           "mouseBrightness": { // lacks brightness control for these LED
-            "disabledLogo": true,
-            "disabledLeft": true,
-            "disabledRight": true
+            "enabledLogo": false,
+            "enabledLeft": false,
+            "enabledRight": false
           }
         },
         {
@@ -93,3 +94,5 @@ Take the following featuresConfig of the Razer Abyssus V2 as an example:
           }
         }
     ]
+
+For a complete list of what a feature allows to configure, have a look at the corresponding feature*.js class (getDefaultConfiguration)
